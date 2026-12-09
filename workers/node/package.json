@@ -15,7 +15,7 @@
     "test": "tsc -p tsconfig.json && node --test \"dist-test/test/*.test.js\""
   },
   "dependencies": {
-    "@confluentinc/kafka-javascript": "1.11.0"
+    "@confluentinc/kafka-javascript": "1.11.1"
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.8",
